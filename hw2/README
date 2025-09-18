@@ -1,0 +1,16 @@
+HW2: Lorenz Attractor
+
+Kevin Kauffman
+CSCI4229 Fall 2025
+
+Key Bindings:
+    left/right arrows rotates model around Y-axis
+    up/down arrous rotates around X-axis
+    F1/F2 Zoom in and out
+    F3/F4 adjust S lorenz parameter by + | - 0.5
+    F5/F6 adjust R lorenz parameter by + | - 0.5
+    F7/F8 adjust S lorenz parameter by + | - 1
+    F12 Reset Lorenz parameters to initial values
+
+Time to complete:
+    About 4 Hours to complete the assignment.

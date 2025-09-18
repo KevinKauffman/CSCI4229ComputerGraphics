@@ -1,0 +1,11 @@
+Frame Rates
+    to measure framerate i ran the gear.c for 30 seconds and quit and then averaged the output over this period.
+    1x1: 13631.000, 13236.800, 13224.800, 13068.00, 13010.600, 13129.200 AVG:  13216.733
+    300x300: 13141.400, 12827.800, 13075.200, 12950.200, 12994.600, 13079.600 AVG: 13011.47
+    Fullscreen: 10498.600, 12931.600, 13028.400, 12831.800, 13086.600, 13067.200 AVG: 12574.034
+
+framerate Explanation:
+
+Time Required:
+
+    The time required for this assignment was about 45 minutes the install and running of gears was pretty straight forward it did take me some time to figer out why the frame rate seemed to be relatively low for the hardware I have in my desktop computer.
